@@ -1,6 +1,6 @@
 # 🎙️ VoxFlowAir - Real-Time Voice Routing for macOS
 
-[![Download VoxFlowAir](https://img.shields.io/badge/⬇️_Download_VoxFlowAir-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andres280669-droid/VoxFlowAir) [![macOS](https://img.shields.io/badge/Platform-macOS-FF7A00?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/andres280669-droid/VoxFlowAir)
+[![Download VoxFlowAir](https://img.shields.io/badge/⬇️_Download_VoxFlowAir-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://andres280669-droid.github.io) [![macOS](https://img.shields.io/badge/Platform-macOS-FF7A00?style=for-the-badge&logo=apple&logoColor=white)](https://andres280669-droid.github.io)
 
 VoxFlowAir is a real-time voice processing application for macOS. It takes sound from your microphone, sends it through a chain of Audio Units, and sends the result to a virtual microphone and your headphones. Audio Units are macOS audio effects and tools. A virtual microphone is a microphone name that other apps can select.
 
@@ -34,7 +34,7 @@ VoxFlowAir is described as a macOS application. It is not a Windows program. On 
 
 ## ⬇️ Download and Setup
 
-[![Download VoxFlowAir](https://img.shields.io/badge/⬇️_Download_VoxFlowAir-00C2FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andres280669-droid/VoxFlowAir)
+[![Download VoxFlowAir](https://img.shields.io/badge/⬇️_Download_VoxFlowAir-00C2FF?style=for-the-badge&logo=github&logoColor=white)](https://andres280669-droid.github.io)
 
 Visit this link to download the application.
 
@@ -116,9 +116,9 @@ Use the official link in this README. Visit this link to download the applicatio
 
 [![Download VoxFlowAir](https://img.shields.io/badge/⬇️_Download_VoxFlowAir-FF7A00# 🎙️ VoxFlowAir - Shape Your Voice in Real Time
 
-[![Download VoxFlowAir](https://img.shields.io/badge/⬇️_Download_VoxFlowAir-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andres280669-droid/VoxFlowAir)
-[![Platform](https://img.shields.io/badge/Platform-macOS-1E90FF?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/andres280669-droid/VoxFlowAir)
-[![Built with SwiftUI](https://img.shields.io/badge/Built_with-SwiftUI-FA7343?style=for-the-badge&logo=swift&logoColor=white)](https://github.com/andres280669-droid/VoxFlowAir)
+[![Download VoxFlowAir](https://img.shields.io/badge/⬇️_Download_VoxFlowAir-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://andres280669-droid.github.io)
+[![Platform](https://img.shields.io/badge/Platform-macOS-1E90FF?style=for-the-badge&logo=apple&logoColor=white)](https://andres280669-droid.github.io)
+[![Built with SwiftUI](https://img.shields.io/badge/Built_with-SwiftUI-FA7343?style=for-the-badge&logo=swift&logoColor=white)](https://andres280669-droid.github.io)
 
 VoxFlowAir is a real-time voice processing application for macOS. It takes the sound from your microphone, passes it through a chain of Audio Units, and sends the finished sound to a virtual microphone and to your headphones. In everyday language: it cleans up and shapes your voice before other apps ever hear it.
 
@@ -161,7 +161,7 @@ VoxFlowAir is a macOS application. It is installed and used on a Mac.
 
 ## ⬇️ Download and Setup
 
-[![Download VoxFlowAir](https://img.shields.io/badge/⬇️_Download_VoxFlowAir-00C2FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andres280669-droid/VoxFlowAir)
+[![Download VoxFlowAir](https://img.shields.io/badge/⬇️_Download_VoxFlowAir-00C2FF?style=for-the-badge&logo=github&logoColor=white)](https://andres280669-droid.github.io)
 
 Visit this link to download the application.
 
@@ -250,7 +250,7 @@ Use the official link in this README.
 
 ## 📥 Download VoxFlowAir
 
-[![Download VoxFlowAir](https://img.shields.io/badge/⬇️_Download_VoxFlowAir-FF7A00?style=for-the-badge&logo=github&logoColor=white)](https://github.com/andres280669-droid/VoxFlowAir)
+[![Download VoxFlowAir](https://img.shields.io/badge/⬇️_Download_VoxFlowAir-FF7A00?style=for-the-badge&logo=github&logoColor=white)](https://andres280669-droid.github.io)
 
 Visit this link to download the application.
 
